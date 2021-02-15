@@ -1,1 +1,5 @@
 Este documento é direcionado para os desenvolvedores do respectivo software, stakeholders do projeto, gerentes do projeto, usuários que usuários avançados / profissionais, como engenheiros ou pesquisadores, que possuem interesse em estudar o sistema da Locadora LoCar.
+
+## Escopo do Produto
+
+O sistema da Locadora LoCar possui como objetivo gerenciar uma ampla rede de locadoras de veículos distribuídas em várias filiais por todo Brasil. O sistema conta com alguns tipos de usuários, o gerente da locadora que possui permissões para algumas funcionalidades específicas, tais como o controle de funcionários de cada filial onde pode realizar contratações ou demissões. Existe também o cliente que pode realizar locações, em qualquer parte do país e em qualquer filial, através da versão web deste sistema. 
