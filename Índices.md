@@ -1,0 +1,1 @@
+Este documento é direcionado para os desenvolvedores do respectivo software, stakeholders do projeto, gerentes do projeto, usuários que usuários avançados / profissionais, como engenheiros ou pesquisadores, que possuem interesse em estudar o sistema da Locadora LoCar.
