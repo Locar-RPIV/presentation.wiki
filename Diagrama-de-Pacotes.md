@@ -1,0 +1,1 @@
+![Diagrama de Pacotes](https://t8633058.p.clickup-attachments.com/t8633058/e3bdb3bc-bb79-403f-a859-4df2715c0334/pacotes%20locadora%20veiculos.png?view=open)
