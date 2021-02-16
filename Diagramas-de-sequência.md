@@ -1,0 +1,6 @@
+![RF9](https://t8633058.p.clickup-attachments.com/t8633058/c39eccfa-7f59-4632-9a76-7ff1f4240b74/RF9%20-%20Reservar%20Veiculos.png?view=open)
+![RF14](https://t8633058.p.clickup-attachments.com/t8633058/d3c1c4e2-b2a2-4d5e-a7cc-539b79423dd5/RF14.png?view=open)
+![RF15](https://t8633058.p.clickup-attachments.com/t8633058/6120a2aa-6a4f-4a34-a537-c1de010c981d/Registrar%20ve%C3%ADculo%20do%20Cliente%20Parceiro%20RF16.png?view=open)
+![RF16](https://t8633058.p.clickup-attachments.com/t8633058/50783078-fccf-4be2-af05-9e5b73d3e090/Registrar%20Cliente%20Parceiro%20RF15.png?view=open)
+![RF19](https://t8633058.p.clickup-attachments.com/t8633058/eec65888-e5be-45f7-91f6-c0802536b08c/RF19.png?view=open)
+![RF20](https://t8633058.p.clickup-attachments.com/t8633058/860cdbbe-d106-41ca-ad86-fbef605430ea/RF20%20-%20Cadastro.png?view=open)
