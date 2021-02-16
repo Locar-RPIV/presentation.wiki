@@ -1,0 +1,1 @@
+![Diagrama de Classes](https://t8633058.p.clickup-attachments.com/t8633058/98ddbe20-b5cc-464f-bd98-21bec52feca4/diagrama%20de%20classes.png?view=open)
