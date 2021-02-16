@@ -1,0 +1,1 @@
+![Casos de uso](https://t8633058.p.clickup-attachments.com/t8633058/4ebd24a2-424e-4fa9-8126-f2051f8a90e1/casos%20de%20uso.png?view=open)
