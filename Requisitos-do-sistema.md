@@ -46,3 +46,11 @@
 | Regras de negócio          |                                                                                                                                                                   |
 | RN1                        | O processo de revisão deve acontecer sempre que um carro for devolvido, verificando se seu tanque está cheio, sua quilometragem atualizada e ele deve ser lavado. |
 
+| Identificador              | RF9                                                                                |
+|----------------------------|------------------------------------------------------------------------------------|
+| Versão                     | 1                                                                                  |
+| Data da última atualização | 11/11                                                                              |
+| Nome                       | Reservar veículos.                                                                 |
+| Descrição                  | O sistema deve permitir a reserva de veículos de qualquer filial de forma on-line. |
+| Regras de negócio          |                                                                                    |
+| RN1                        | O sistema deve alterar o status do veículo para reservado.                         |
