@@ -1,0 +1,1 @@
+![Arquitetura MVC](https://t8633058.p.clickup-attachments.com/t8633058/81d2e279-1f41-432c-b216-9fdcd0675ecc/ARQUITETURA.png?view=open)
