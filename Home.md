@@ -1,5 +1,3 @@
-# Documentação de Requisitos de Software LoCar
-
 ## Sumário
 1. * [Apresentação](https://github.com/Locar-RPIV/presentation/wiki/Presentation)
 2. * [Índices](https://github.com/Locar-RPIV/presentation/wiki/Índices)
